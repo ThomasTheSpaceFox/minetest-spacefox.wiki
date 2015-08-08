@@ -10,12 +10,14 @@ it features 16px textures drawn by ThomasTheSpaceFox (Thomas Leathers) the scree
 ![screenshot form mod](https://github.com/ThomasTheSpaceFox/minetest-spacefox/blob/master/screenshot.png?raw=true)
 
 nodes:
+
 fox block:
-a light emitting node with a fox face on it:
 ![texture from mod](https://github.com/ThomasTheSpaceFox/minetest-spacefox/blob/master/textures/spacefox_foxblock.png?raw=true)
+a light emitting node with a fox face on it:
 
 
 magic super light:
-a light emitting node that looks like it has a round bright light on each side:
 ![texture from mod](https://github.com/ThomasTheSpaceFox/minetest-spacefox/blob/master/textures/spacefox_superlight.png?raw=true)
+a light emitting node that looks like it has a round bright light on each side:
+
 
