@@ -2,7 +2,7 @@
 
 spacefox is a mod for the open source game: Minetest.
 
-it has a futuristic and furry (ie the fox block) feel to it.
+it has a futuristic and furry feel to it.
 
 it provides decorative nodes for creative mode purposes
 
