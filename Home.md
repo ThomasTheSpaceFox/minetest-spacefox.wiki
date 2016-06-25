@@ -4,6 +4,8 @@ spacefox is a mod for the open source game: Minetest.
 
 it has a futuristic and furry feel to it.
 
+NOTE: when installing the mod be sure to rename folder from minetest-spacefox-blahblah ect. to "spacefox"
+
 it provides decorative nodes for creative mode purposes
 
 it features 16px textures drawn by ThomasTheSpaceFox (Thomas Leathers) the screenshot file and textures are shown here for your convenience.
